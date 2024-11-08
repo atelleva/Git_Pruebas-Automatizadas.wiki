@@ -1,6 +1,5 @@
-- Creación de Post
-- Eliminación de Post
-- Creación de Suscripción
+- Gestión de Publicaciones
+- Gestión de Suscripción
 - Cambiar Idioma de Publicación
 - Acceder a Pagina de Configuración
 
