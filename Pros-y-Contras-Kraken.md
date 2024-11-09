@@ -1,4 +1,4 @@
-Pros KRAKEN
+**Pros KRAKEN**
 
 * Instalación y Configuración de forma sencilla.
 
@@ -6,6 +6,6 @@ Pros KRAKEN
 
 * Dado que las pruebas se escriben en javascript es accesible para los desarrolladores web. 
 
-Contras KRAKEN
+**Contras KRAKEN**
 
  * Puede presentar problemas en escenarios de pruebas de alta complejidad.
