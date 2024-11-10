@@ -8,5 +8,5 @@ Es compatible con diferentes navegadores como chrome, Edge y Firefox.
 
 **Contras cypress**
 
-* Su instalaci+on y configuración es un poco compleja.
+* Su instalación y configuración es un poco compleja.
 * Solo es utilizada para aplicaciones web.
