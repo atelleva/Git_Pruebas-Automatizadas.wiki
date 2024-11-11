@@ -6,8 +6,8 @@
 | **F02 - Crear tags internos** | Permite crear tags internos para vincularlos en las publicaciones. | F02-E1, F02-E2, F02-E3 |
 | **F03 - Gestión de usuarios** | Permite a los administradores gestionar roles y permisos de diferentes usuarios que colaboran en el contenido (editores, escritores, administradores). | - |
 | **F04 - Configuración Menú** | Permite a los administradores y colaboradores acceder al panel de control de Ghost con su correo electrónico y contraseña para gestionar el contenido y las configuraciones del sitio. | - |
-| **F05 - Importar / Exportar** | Facilita la exportación de contenido como respaldo y la importación de datos en caso de restauración o migración de información. | F05-E1, F05-E2, F05-E3 |
-| **F06 - Gestionar Publicaciones** | Permite a los usuarios crear, editar y publicar entradas de blog con contenido personalizado, imágenes, y etiquetas. | F06-E1, F06-E2 |
+| **F05 - Importar / Exportar** | Facilita la exportación de contenido como respaldo y la importación de datos en caso de restauración o migración de información. | F05-E1, F05-E2 |
+| **F06 - Gestionar Publicaciones** | Permite a los usuarios crear, editar y publicar entradas de blog con contenido personalizado, imágenes, y etiquetas. | F06-E1, F06-E2, F06-E3 |
 
 # Escenarios de prueba
 
@@ -20,9 +20,7 @@
 | F02-E2    | Escenario negativo - Crear tag interno con datos incompletos | **Given** que el usuario intenta crear un tag interno, **when** proporciona datos incompletos, **then** el sistema no almacena el tag y muestra un mensaje de error. | Crear tags internos            |
 | F02-E3    | Escenario negativo - Consultar tags internos creados | **Given** que el usuario ha creado un tag interno previamente, **when** accede a la pestaña de tags internos, **then** puede visualizar, modificar o eliminar el tag creado. | Crear tags internos            |
 | F05-E1    | Escenario positivo - Exportar contenido            | **Given** que el usuario accede a la sección de importación/exportación, **when** elige exportar el contenido como respaldo, **then** el sistema genera un archivo de exportación con el contenido del sitio. | Importar / Exportar            |
-| F05-E2    | Escenario positivo - Importar contenido            | **Given** que el usuario tiene un archivo de respaldo, **when** lo importa en el sistema, **then** el contenido se restaura correctamente en el sitio. | Importar / Exportar            |
+| F05-E2    | Escenario negativo - Importar archivo inválido     | **Given** que el usuario intenta importar un archivo inválido, **when** selecciona el archivo en la sección de importación, **then** el sistema debería rechazar el archivo y mostrar un mensaje de error, pero actualmente lo permite sin fallar. | Importar / Exportar            |
 | F06-E1    | Escenario positivo - Crear y programar publicación | **Given** que el usuario accede a la sección de publicaciones, **when** crea y programa una nueva entrada de blog, **then** la publicación se guarda y se programa correctamente para su publicación en la fecha y hora seleccionadas. | Gestionar Publicaciones        |
 | F06-E2    | Escenario negativo - Crear publicación sin título  | **Given** que el usuario accede a la sección de publicaciones, **when** intenta crear una entrada de blog sin título, **then** el sistema no permite guardar la publicación y muestra un mensaje de error indicando que el título es obligatorio. | Gestionar Publicaciones        |
-| F06-E3    |  Escenario positivo - Prueba Creación de publicación con contenido en Markdown | **Given** que el usuario accede a la sección de publicaciones, **when** crea una entrada de blog usando contenido en formato Markdown, **then** el sistema muestra correctamente el contenido formateado en la vista previa y la publicación. | Gestionar Publicaciones        |
-
-
+| F06-E3    | Escenario positivo - Prueba Creación de publicación con contenido en Markdown | **Given** que el usuario accede a la sección de publicaciones, **when** crea una entrada de blog usando contenido en formato Markdown, **then** el sistema muestra correctamente el contenido formateado en la vista previa y la publicación. | Gestionar Publicaciones        |
