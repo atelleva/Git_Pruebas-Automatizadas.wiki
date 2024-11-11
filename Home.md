@@ -1,6 +1,15 @@
 # Bienvenidos a la Wiki del Repositorio Git_Pruebas-Automatizadas
 
-En la wiki del repositorio se detallan las **[5 funcionalidades bajo pruebas](https://github.com/atelleva/Git_Pruebas-Automatizadas/wiki/Funcionalidades)** con la información solicitada. [2 puntos]  
-**NOTA:** Si desean definir más funcionalidades, pueden hacerlo. El mínimo de funcionalidades es 5.
+# Listado de funcionalidades
 
-En la wiki del repositorio se describen los **[20 escenarios de pruebas](https://github.com/atelleva/Git_Pruebas-Automatizadas/wiki/Escenarios-de-Pruebas)** con la información solicitada. [3 puntos]
+F01-Acceder al blog con contraseña: Permite agregar un nivel de seguridad adicional protegiendo el sitio con contraseña.
+
+F02-Crear tags internos: Permite crear tags internos para vincularlos en las publicaciones.
+
+F03-Gestión de usuarios: Permite a los administradores gestionar roles y permisos de diferentes usuarios que colaboran en el contenido (editores, escritores, administradores). 
+ 
+F04-Configuración Menú: Permite a los administradores y colaboradores acceder al panel de control de Ghost con su correo electrónico y contraseña para gestionar el contenido y las configuraciones del sitio
+
+F05-Gestionar Publicaciones: Permite a los usuarios crear, editar y publicar entradas de blog con contenido personalizado, imágenes, y etiquetas. 
+
+F06-Importar / Exportar: Facilita la exportación de contenido como respaldo y la importación de datos en caso de restauración o migración de información
