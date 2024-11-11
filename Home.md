@@ -1,4 +1,4 @@
-#Funcionalidades
+# #Funcionalidades
 | Funcionalidad | Descripción | Escenarios de Prueba |
 |---------------|-------------|----------------------|
 | **F01 - Acceder al blog con contraseña** | Permite agregar un nivel de seguridad adicional protegiendo el sitio con contraseña. | F01-E1, F01-E2, F01-E3 |
