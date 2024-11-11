@@ -1,5 +1,7 @@
 F01-Acceder al blog con contraseña: Permite agregar un nivel de seguridad adicional protegiendo el sitio con contraseña.
 
+> E1-Escenario positivo - Configurar contraseña
+
 F02-Crear tags internos: Permite crear tags internos para vincularlos en las publicaciones.
 
 F03-Gestión de usuarios: Permite a los administradores gestionar roles y permisos de diferentes usuarios que colaboran en el contenido (editores, escritores, administradores). 
