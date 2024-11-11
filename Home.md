@@ -1,4 +1,4 @@
-#Funcionalidades
+# Funcionalidades
 
 | Funcionalidad | Descripción | Escenarios de Prueba |
 |---------------|-------------|----------------------|
