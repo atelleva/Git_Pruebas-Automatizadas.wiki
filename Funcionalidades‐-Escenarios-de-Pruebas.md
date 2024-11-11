@@ -1,7 +1,7 @@
 F01-Acceder al blog con contraseña: Permite agregar un nivel de seguridad adicional protegiendo el sitio con contraseña.
 
 * E1-Escenario positivo - Configurar contraseña: En este caso de prueba se configura la contraseña para proteger un sitio. 
-* E2-Escenario positivo - Acceder al sitio con contraseña correcta: Luego de establecer la contraseña, se dirige a la página del sitio y se ingresa con la esta. El comportamiento esperado es que una vez ingresada la contraseña, se desbloquee el contenido del sitio.
+* E2-Escenario positivo - Acceder al sitio con contraseña correcta: Luego de establecer la contraseña, se dirige a la página del sitio y se ingresa con esta. El comportamiento esperado es que una vez ingresada la contraseña, se desbloquee el contenido del sitio.
 * E3-Escenario Negativo - Acceder al sitio con contraseña incorrecta:Luego de establecer la contraseña, se dirige a la página del sitio y se ingresa con un valor erróneo. El comportamiento esperado es que una vez ingresada esta contraseña, el sitio permanece bloqueado y muestra un error indicando que e ingreso una contraseña incorrecta.
 
 F02-Crear tags internos: Permite crear tags internos para vincularlos en las publicaciones.
